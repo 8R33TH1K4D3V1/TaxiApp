@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/TaxiApp.iml" filepath="$PROJECT_DIR$/TaxiApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaxiClone.iml" filepath="$PROJECT_DIR$/TaxiClone.iml" />
     </modules>
   </component>
 </project>
